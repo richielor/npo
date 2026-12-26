@@ -1,0 +1,67 @@
+body { font-family: Arial, sans-serif; background: #f0f4f3;
+     max-width: 400px; margin: 60px auto; 
+     padding: 20px; text-align: center; }
+input, button { width: 90%; padding: 10px; border-radius: 6px; 
+    border: 1px solid #ccc; box-sizing: border-box; }
+button { background: #1f7a5c; color: white; cursor: pointer; }
+a { color: #1f7a5c; }
+
+body.dash { max-width: 900px; margin: 0 auto; }
+.dash header { display: flex; justify-content: space-between; 
+    align-items: center; background: #1f7a5c; color: white;
+     padding: 12px 20px; border-radius: 8px; }
+.right { display: flex; align-items: center; gap: 15px; }
+.right form { margin: 0; }
+.avatar { display: flex; justify-content: center; align-items: center; 
+    width: 40px; height: 40px; border-radius: 50%; 
+    background: white; overflow: hidden; cursor: pointer; }
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
+
+details { position: relative; }
+summary { list-style: none; font-size: 26px; cursor: pointer; }
+.menu { position: absolute; right: 0; top: 45px;
+     width: 220px; background: white; color: #333; 
+     text-align: left; 
+     padding: 10px 15px; border-radius: 8px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2); z-index: 1; }
+
+.cards { display: flex; flex-wrap: wrap; 
+    justify-content: center; gap: 20px; }
+.card { width: 180px; height: 160px; 
+    perspective: 800px; text-decoration: none; }
+.inner { position: relative; width: 100%;
+     height: 100%; transform-style: preserve-3d;
+      transition: transform 0.6s; }
+.card:hover .inner { transform: rotateY(180deg); }
+.face { position: absolute; inset: 0; display: flex;
+     flex-direction: column; justify-content: center;
+      align-items: center; background: white; 
+      border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+       backface-visibility: hidden; }
+.face h1 { margin: 0 0 10px; font-size: 40px; }
+.back { background: #1f7a5c; color: white; 
+    transform: rotateY(180deg); }
+    .dash header a { color: white; 
+        text-decoration: none; }
+.box { background: white; padding: 20px;
+     margin-bottom: 20px; border-radius: 10px; 
+     box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+.box h3 { margin-top: 0; }
+.row { display: flex; flex-wrap: wrap; gap: 10px; }
+.row input { flex: 1; width: auto; min-width: 150px; }
+.row button { width: auto; padding: 10px 25px; }
+table { width: 100%; border-collapse: collapse; 
+    margin-top: 15px; text-align: left; }
+th { background: #1f7a5c; color: white; }
+th, td { padding: 10px; border-bottom: 1px solid #ddd; }
+td form { margin: 0; }
+button.delete { width: auto; background: #c0392b;
+     border: none; padding: 6px 12px; }
+     .dash header .menu a {
+    display: block;
+    background: #c0392b;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    border-radius: 6px;
+}
