@@ -65,6 +65,7 @@ $totalDonors = $conn->query("SELECT COUNT(*) FROM donors")->fetch_row()[0];
                 <p>Role: <?php echo ucfirst($user["role"]); ?></p>
                 <p>Joined: <?php echo date("d M Y", strtotime($user["created_at"])); ?></p>
                 <a href="logout.php">Logout</a>
+                <p><a href="password.php" style="background:#007a5e;">Change password</a></p>
             </div>
         </details>
     </div>
