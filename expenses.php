@@ -10,8 +10,7 @@ $isAdmin = ($_SESSION["role"] == "admin");
 $error = "";
 
 // Money left = donations for the project minus its expenses
-$balance = "(SELECT COALESCE(SUM(amount),0) FROM donations WHERE purpose = p.name) - (SELECT COALESCE(SUM(amount),0) FROM expenses WHERE project_id = p.id)";
-
+$balance = "(SELECT COALESCE(SUM(amount),0) FROM donations WHERE purpose = p.name) - (SELECT COALESCE(SUM(amount),0) FROM expenses WHERE project_id = p.id) - (SELECT COALESCE(SUM(amount),0) FROM transfers WHERE from_id = p.id) + (SELECT COALESCE(SUM(amount),0) FROM transfers WHERE to_id = p.id)";
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     if (!$isAdmin) die("Access denied. Admins only.");
 
