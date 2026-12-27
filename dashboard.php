@@ -111,6 +111,12 @@ $totalDonors = $conn->query("SELECT COUNT(*) FROM donors")->fetch_row()[0];
         <div class="face back">Click to open</div>
     </div>
     </a>
+    <a class="card" href="expenses.php">
+    <div class="inner">
+        <div class="face"><h1>🧾</h1>Expenses</div>
+        <div class="face back">Click to open</div>
+    </div>
+    </a>
     <?php if ($isAdmin) { ?>
     <a class="card" href="staff.php">
         <div class="inner">
