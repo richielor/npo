@@ -3,15 +3,15 @@
 A web application for managing a non-profit's donors, donations, projects, volunteers and beneficiaries. Built for a Web Engineering course.
 
 ## Features
-- Secure login with hashed passwords
-- **Admin:** adds and manages records and creates staff accounts
-- **Staff:** view records
-- Dashboard with profile photo and account menu
-- Donors: add, search, edit and delete
-- Donations: record amount, purpose and date
-- Projects: created from donation purposes, with status Planned, Ongoing or Completed
-- Volunteers and beneficiaries linked to projects
-- Completed projects are locked against changes
+- Secure login with hashed passwords and admin/staff roles
+- Dashboard with totals, profile photo and account menu
+- Staff management and password change
+- Donors and donations
+- Projects created from donation purposes; completed projects are locked
+- Expenses that can't exceed the money available
+- Transfer of leftover money between projects
+- Volunteers and beneficiaries
+- Searchable tables and printable reports by date
 
 ## Built With
 HTML, CSS, JavaScript, PHP and MySQL/MariaDB (XAMPP)
