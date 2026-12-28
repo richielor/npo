@@ -65,3 +65,5 @@ button.delete { width: auto; background: #c0392b;
     padding: 8px;
     border-radius: 6px;
 }
+.stats { display: flex; flex-wrap: wrap; justify-content: space-around; gap: 15px; margin-bottom: 25px; }
+.stats b { display: block; font-size: 22px; color: #007a5e; }
