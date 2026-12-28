@@ -65,3 +65,13 @@ button.delete { width: auto; background: #c0392b;
     padding: 8px;
     border-radius: 6px;
 }
+body.login { min-height: 100vh; margin: 0 auto; display: flex; 
+    align-items: center; box-sizing: border-box; }
+.login .box { width: 100%; margin: 0; padding: 30px; 
+    border-top: 6px solid #007a5e; }
+.login h1 { margin: 0; font-size: 50px; }
+.login input, .login button { width: 100%; 
+    margin-bottom: 15px; }
+.login label { display: block; 
+    margin-bottom: 15px; text-align: left; }
+.login label input { width: auto; margin: 0 5px 0 0; }
