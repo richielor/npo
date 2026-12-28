@@ -73,6 +73,23 @@ $totalDonors = $conn->query("SELECT COUNT(*) FROM donors")->fetch_row()[0];
 <h2>Welcome, <?php echo htmlspecialchars($user["full_name"]); ?>!</h2>
 <p style="color:red;"><?php echo $error; ?></p>
 
+<?php
+// Gets a single number from the database
+function total($conn, $sql) {
+    return $conn->query($sql)->fetch_row()[0] ?? 0;
+}
+$donated = total($conn, "SELECT SUM(amount) FROM donations");
+$spent   = total($conn, "SELECT SUM(amount) FROM expenses");
+?>
+<div class="box stats">
+    <div><b><?php echo number_format($donated, 2); ?></b>Donated</div>
+    <div><b><?php echo number_format($spent, 2); ?></b>Spent</div>
+    <div><b><?php echo number_format($donated - $spent, 2); ?></b>Available</div>
+    <div><b><?php echo total($conn, "SELECT COUNT(*) FROM projects"); ?></b>Projects</div>
+    <div><b><?php echo total($conn, "SELECT COUNT(*) FROM volunteers"); ?></b>Volunteers</div>
+    <div><b><?php echo total($conn, "SELECT COUNT(*) FROM beneficiaries"); ?></b>Beneficiaries</div>
+</div>
+
 <div class="cards">
     <div class="card">
         <div class="inner">
