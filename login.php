@@ -20,11 +20,28 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $error = "Wrong username or password";
 }
 ?>
-<link rel="stylesheet" href="style.css">
-<h2>Non-Profit Organization Management System Login</h2>
-<p style="color:red;"><?php echo $error; ?></p>
-<form method="post">
-    <input type="text" name="username" placeholder="Enter Your Username" required><br><br>
-    <input type="password" name="password" placeholder="Enter Your Password" required><br><br>
-    <button type="submit">Login</button>
-</form>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login">
+    <div class="box">
+        <h1>🤝</h1>
+        <h2>NPO Management System</h2>
+        <p style="color:red;"><?php echo $error; ?></p>
+
+        <form method="post">
+            <input type="text" name="username" placeholder="Username" required autofocus>
+            <input type="password" name="password" id="password" placeholder="Password" required>
+            <label>
+                <input type="checkbox" onclick="document.getElementById('password').type = this.checked ? 'text' : 'password';">
+                Show password
+            </label>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</body>
+</html>
